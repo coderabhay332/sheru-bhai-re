@@ -1,0 +1,11 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: dFDimZZDR8nhVZKcd2Km5EQwYu0=
+
+Name: assets/bin/Data/data.unity3d
+SHA1-Digest: jYGYhaUJq0T6ZXM6+cWZS+Fvs38=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

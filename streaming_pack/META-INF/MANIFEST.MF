@@ -1,0 +1,14 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: 0uBesrRvHd9m7KLhNu7A2kLwYCw=
+
+Name: assets/UnityServicesProjectConfiguration.json
+SHA1-Digest: v+fYd9RBrj+OvMhJuoUDweVllv0=
+
+Name: assets/google-services-desktop.json
+SHA1-Digest: BdSjhaj5Y5CLyAldBUAbjDdhp4Y=
+
+Name: stamp-cert-sha256
+SHA1-Digest: 5vTkm69vqAbusD/fho7oWwc7j+I=
+

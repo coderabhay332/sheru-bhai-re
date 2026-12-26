@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "928934067610",
+    "project_id": "sheru-bhai-56612",
+    "storage_bucket": "sheru-bhai-56612.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:928934067610:android:a0c63a69283e861e1d8e23",
+        "android_client_info": {
+          "package_name": "com.Skorax.SheruBhaiGame"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD3hysvYGh-WAGadH7b7Zs6egJ9_Wd0lJE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

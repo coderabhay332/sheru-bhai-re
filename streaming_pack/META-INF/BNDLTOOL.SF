@@ -1,0 +1,17 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: tjGr1VEply/uFhGC9VHroOpzg3Y=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: fR7zowjsk3MZulvAhmi72pXYhTw=
+
+Name: assets/UnityServicesProjectConfiguration.json
+SHA1-Digest: 3zH7VEhuCyuNeQ8T1aThjMgA+yA=
+
+Name: assets/google-services-desktop.json
+SHA1-Digest: e2lW0n3RWGbrvS7gI9KKZCnleJ4=
+
+Name: stamp-cert-sha256
+SHA1-Digest: Bs40BvDZ1xrbgQrPTD2x5w/NfHQ=
+
